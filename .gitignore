@@ -1,0 +1,6 @@
+# macOS AppleDouble / metadata files (exFAT drive regenerates these)
+._*
+.DS_Store
+.Spotlight-V100
+.Trashes
+.fseventsd
