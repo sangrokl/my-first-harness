@@ -4,3 +4,6 @@
 .Spotlight-V100
 .Trashes
 .fseventsd
+
+# harness intermediate artifacts
+_workspace/
